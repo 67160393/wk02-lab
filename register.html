@@ -1,0 +1,47 @@
+<form action="/register" method="POST">
+ <fieldset>
+  <legend>ข้อมูลส่วนตัว</legend>
+ 
+  <label for="fname">ชื่อจริง:</label>
+  <input type="text" id="fname" name="firstname" required />
+ 
+  <label for="lname">นามสกุล:</label>
+  <input type="text" id="lname" name="lastname" required />
+  </p>
+  <label for="email">อีเมล:</label>
+  <input type="text" id="email" name="email" required />
+
+  <label for="birthdate">วันเกิด:</label>
+  <input type="date" id="birthdate" name="birthdate" />
+  
+  <fieldset>
+  <legend>เพศ:</legend>
+  <label for="male">ชาย</label>
+  <input type="radio" id="female" name="gender" value="female" />
+  <label for="female">หญิง</label>
+  <input type="radio" id="male" name="gender" value="male" />
+  <label for="male">อื่นๆ</label>
+  </fieldset>
+  <p>
+    <label for="country">ประเทศ:</label>
+    <select id="country" name="country">
+        <option value="">เลือก...</option>
+        <option value="TH">ไทย</option>
+        <option value="US">สหรัฐอเมริกา</option>
+        <option value="KHM">เขมร</option>
+    </select>
+    </p>
+    <legend>ข้อมูลเพิ่มเติม:</legend>
+<textarea id="message" name="message" rows="5" cols="40"></textarea>
+</p>
+
+<input type="checkbox" id="agree" name="agree" />
+<label for="agree">ฉันยอมรับเงื่อนไข</label>
+ 
+
+ </fieldset>
+ 
+ <button type="submit">ส่งข้อมูล</button>
+ <button type="reset">ยกเลิก</button>
+</form>
+
